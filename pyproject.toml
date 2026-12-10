@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-annotator"
+version = "0.3.0"
+description = "Research software fixture: pdf-annotator"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
